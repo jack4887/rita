@@ -1,0 +1,6 @@
+{
+  "name": "Gravbit",
+  "description": "A colorful pixel-art puzzle platformer with custom gravity mechanics and a shareable level editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
